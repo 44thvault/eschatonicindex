@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #08080c;
+  --text: #c4b99a;
+  --text-dim: #6a5f4a;
+  --text-faint: #4a4030;
+  --text-ghost: #2a2520;
+  --accent-gold: #b0a060;
+  --accent-red: #8a5050;
+  --accent-red-dim: #5a3535;
+  --accent-gold-dim: #6a5f2a;
+  --border: #1a1815;
+  --border-active: #3a3020;
+  --surface: rgba(14, 13, 18, 0.5);
+  --surface-active: rgba(20, 18, 10, 0.8);
+  --font-display: 'Cormorant Garamond', 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(176, 160, 96, 0.2);
+  color: #d4c9a8;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-ghost);
+  border-radius: 2px;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.03; }
+  50% { opacity: 0.06; }
+}
+
+.fade-up {
+  animation: fadeUp 0.6s ease;
+}
+
+.lore-paragraph {
+  font-size: clamp(15px, 2vw, 17px);
+  line-height: 1.85;
+  color: #9a8f7a;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.lore-paragraph:not(:first-child) {
+  text-indent: 2em;
+}
+
+button {
+  font-family: var(--font-display);
+}
